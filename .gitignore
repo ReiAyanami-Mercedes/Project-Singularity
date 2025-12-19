@@ -1,0 +1,44 @@
+# =========================
+# 1. C++ & Visual Studio
+# =========================
+.vs/
+out/
+build/
+x64/
+Debug/
+Release/
+*.obj
+*.pdb
+*.ilk
+*.aps
+*.user
+
+# =========================
+# 2. Unity Host
+# =========================
+# 忽略 Unity 自动生成的大体积文件夹
+Singularity_Host/[Ll]ibrary/
+Singularity_Host/[Tt]emp/
+Singularity_Host/[Oo]bj/
+Singularity_Host/[Bb]uild/
+Singularity_Host/[Bb]uilds/
+Singularity_Host/[Ll]ogs/
+Singularity_Host/[Uu]serSettings/
+
+# 这一行非常重要：不要忽略 DLL！
+# 虽然通常不传二进制，但为了展示方便，或者你可以选择忽略它
+# 这里建议忽略，让 CMake 自动生成
+*.dll
+*.exe
+*.so
+*.dylib
+
+# 必须保留 Unity 的 meta 文件
+!*.meta
+
+# =========================
+# 3. CMake
+# =========================
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
