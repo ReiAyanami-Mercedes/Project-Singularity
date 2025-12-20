@@ -3,7 +3,9 @@ guid: 62bddd6bdcf9e7a40932454cb31af75f
 MonoImporter:
   externalObjects: {}
   serializedVersion: 2
-  defaultReferences: []
+  defaultReferences:
+  - InstanceMesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+  - InstanceMat: {fileID: 2100000, guid: 4dd7227bc390c3c42bb9239a9ecd15d1, type: 2}
   executionOrder: 0
   icon: {instanceID: 0}
   userData: 
